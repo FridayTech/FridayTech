@@ -56,13 +56,7 @@ I am adaptable to different technology domains and enjoy building scalable, main
 
 ![Cpp](./images/cpp-logo.png)
 
-<br>
-<br>
-
 ![ROS](./images/ros.png)
-
-<br>
-<br>
 
 ![Unreal Engine](./images/UE.png)
 
