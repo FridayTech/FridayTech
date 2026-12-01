@@ -50,17 +50,25 @@ I am adaptable to different technology domains and enjoy building scalable, main
 - Multi-platform integration, i.e. PSN, XBox, Steam, Epic
 - Multiplayer
 - Perforce
+
 <br>
 <br>
+
 ![Cpp](./images/cpp-logo.png)
+
 <br>
 <br>
+
 ![ROS](./images/ros.png)
+
 <br>
 <br>
+
 ![Unreal Engine](./images/UE.png)
+
 <br>
 <br>
+
 ## Gamedev Contribution
 - [Splitgate by 1047 Games](https://www.splitgate.com/)
 - [Deceive Inc by Sweet Bandits Studio](https://deceiveinc.com/)
