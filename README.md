@@ -51,17 +51,10 @@ I am adaptable to different technology domains and enjoy building scalable, main
 - Multiplayer
 - Perforce
 
-<br>
-<br>
-
-![Cpp](./images/cpp-logo.png)
-
-![ROS](./images/ros.png)
-
-![Unreal Engine](./images/UE.png)
-
-<br>
-<br>
+|  |  |  |
+| --- | --- | --- |
+| ![Cpp](./images/cpp-logo.png) | ![ROS](./images/ros.png) | ![Unreal Engine](./images/UE.png) |
+|  |  |  |
 
 ## Gamedev Contribution
 - [Splitgate by 1047 Games](https://www.splitgate.com/)
