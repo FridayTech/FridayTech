@@ -1,3 +1,8 @@
+<p align="center">
+    <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2U0NGNnNWVlN2d1NGo3ZmNoZ3czemRzaGttOXE5bHU4NWtzcnU3aSZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/AQXiDenjpfCAA5PqNt/giphy.gif" width='200'></img>
+</p>
+
+
 # Senior C++ Software Developer | Robotics Enthusiast | Gamedev on the Side
 ## C, C++/C# || Unreal Engine || M.Eng in Robotics, Computer Science
 
@@ -51,10 +56,11 @@ I am adaptable to different technology domains and enjoy building scalable, main
 - Multiplayer
 - Perforce
 
-|  |  |  |
-| --- | --- | --- |
-| ![Cpp](./images/cpp-logo.png) | ![ROS](./images/ros.png) | ![Unreal Engine](./images/UE.png) |
-|  |  |  |
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,cpp,cs,cmake,ros,opencv,py,unreal,bitbucket,git,github,visualstudio,vscode" />
+  </a>
+</p>
 
 ## Gamedev Contribution
 - [Splitgate by 1047 Games](https://www.splitgate.com/)
@@ -63,3 +69,7 @@ I am adaptable to different technology domains and enjoy building scalable, main
 - [Payday 2 by Starbreeze Studio](https://www.starbreeze.com/our-work/payday-2/)
 - [Borderlands 3 by Gearbox](https://2k.com/games/borderlands/)
 - Some unpublished games
+
+<p align="center">
+    <img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExZ3A2bGtmc2xyazEybDUzZDdjbnF1NzlsczZuMnU5Ym9jcW50Z3J4ZiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/cC4jUAUPDQ91K/giphy.gif"></img>
+</p>
